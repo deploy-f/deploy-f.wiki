@@ -2,7 +2,7 @@
 
 Для сборки выполните команду:
 ```
-dotnet build -c Release -o publish
+dotnet publish -c Release -o publish
 ```
 
 # 2. Упаковка сборки в архив
